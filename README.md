@@ -1,4 +1,4 @@
-# Kamorudeen-Adebayo
+# Kamorudeen Adebayo
 
 **Cybersecurity Analyst | SOC Analyst | IT Support**
 
